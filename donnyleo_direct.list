@@ -2,6 +2,9 @@
 DOMAIN-SUFFIX,2007543.xyz
 DOMAIN-SUFFIX,argotunnel.com
 
+# 谷歌商店
+DOMAIN-SUFFIX,googleapis.cn
+
 # TVBox 视频源
 DOMAIN-SUFFIX,dytt-cinema.com
 DOMAIN-SUFFIX,dyttzyapi.com
